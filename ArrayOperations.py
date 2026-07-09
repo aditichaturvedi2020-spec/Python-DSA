@@ -1,0 +1,11 @@
+students = ["Aditi", "Neha", "Priya"]
+print("Original list: ", students)
+students.append("Aman")
+print("After append", students)
+students.insert(1 , "Pratyush")
+print("After insert: ", students)
+students.remove("Priya")
+print("After remove: ", students)
+students.pop(2)
+print("After pop: ", students)
+print(len(students))
